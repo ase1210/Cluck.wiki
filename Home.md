@@ -6,4 +6,4 @@ Welcome to the Cluck wiki!
 
 [Schema](https://github.com/ase1210/Cluck/wiki/Schema)
 
-Sample State
+[Sample State](https://github.com/ase1210/Cluck/wiki/Sample-State)
