@@ -4,6 +4,6 @@ Welcome to the Cluck wiki!
 
 [MVP List](https://github.com/ase1210/Cluck/wiki/MVP-List)
 
-Schema
+[Schema](https://github.com/ase1210/Cluck/wiki/Schema)
 
 Sample State
