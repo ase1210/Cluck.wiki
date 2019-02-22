@@ -7,7 +7,7 @@
       1: {
        id: 1,
        full_name: "Drew Damaskin",
-       display_name: "Drew"     
+       display_name: "Drew", 
       },
       2: {
        id: 2,
@@ -26,19 +26,19 @@
        body: "Welcome to Cluck",
        author_id: 1,
        chatroom_id: 1
-      }
+      },
       2: {
        id: 2,
        body: "Thanks!  So I just type stuff here I guess?",
        author_id: 2,
        chatroom_id: 1
-      }
+      },
       3: {
        id: 3,
        body: "Hey Drew",
        author_id: 3,
        chatroom_id: 2
-      }
+      },
       4: {
        id: 4,
        body: "Hey Becca",
@@ -53,7 +53,7 @@
        room_type: "channel",
        admin_id: 1,
        messageIds: [1, 2]
-      }
+      },
       2: {
        id: 2,
        name: "general",
@@ -67,22 +67,22 @@
        id: 1,
        chatroom_id: 1,
        user_id: 1
-      }
+      },
       2: {
        id: 2,
        chatroom_id: 1,
        user_id: 2
-      }
+      },
       3: {
        id: 3,
        chatroom_id: 1,
        user_id: 3
-      }
+      },
       4: {
        id: 4,
        chatroom_id: 2,
        user_id: 3
-      }
+      },
       5: {
        id: 5,
        chatroom_id: 2,
