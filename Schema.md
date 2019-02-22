@@ -33,9 +33,9 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `name`        | string    | not null, unique      |
+| `name`        | string    | not null, indexed, unique      |
 | `room_type`   | string    | not null     |
-| `admin_id`    | integer   | not null    |
+| `admin_id`    | integer   | not null, indexed   |
 
 * index on `name`, `unique: true`
 * `admin_id` references `users`
