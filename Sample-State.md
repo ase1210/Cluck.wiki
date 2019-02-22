@@ -99,6 +99,6 @@
     chatroomErrors: ["A chatroom with that name already exists"],
     chatroomUserErrors: ["That user is already in the chatroom"]
   },
-  session: { currentUser: 1	}
+  session: { currentUser: 1 }
 }
 ```
