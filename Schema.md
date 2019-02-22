@@ -34,13 +34,12 @@
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, unique      |
-| `room_type`   | string    | not null, unique      |
-| `admin_id`    | integer   | not null, unique      |
+| `room_type`   | string    | not null     |
+| `admin_id`    | integer   | not null    |
 
 * index on `name`, `unique: true`
-* index on `room_type`, `unique: true`
 * `admin_id` references `users`
-* index on `admin_id`, `unique: true`
+* index on `admin_id`
 
 ## `chatroomUsers`
 
