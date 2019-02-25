@@ -15,6 +15,6 @@
 
 ### `chatroom`
 * `GET /api/chatrooms/` - returns a list of all chatrooms
-* `GET /api/chatrooms/:chatroomId` - returns the chatroom information as well as the messages it contains
+* `GET /api/chatrooms/:chatroom_id` - returns the chatroom information as well as the messages it contains
 
 
