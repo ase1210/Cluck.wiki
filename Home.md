@@ -1,6 +1,6 @@
 Welcome to the Cluck wiki!
 
-Check out [Cluck here](https://slack.com)!
+Check out [Cluck](https://slack.com)!
 
 # Cluck Design Documents
 
