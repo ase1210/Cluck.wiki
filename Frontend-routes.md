@@ -15,7 +15,7 @@
 * `/signup`
   * `SessionForm`
 
-(This route require a user to be logged in)
+(This route requires a user to be logged in)
 * `/messages/:chatroomId`
   * `ChatroomIndex`
   * `ChatroomShow`
