@@ -5,14 +5,11 @@
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `email`           | string    | not null, indexed, unique |
+| `username`        | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `fname`           | string    | not null                  |
-| `lname`           | string    | not null                  |
-| `display_name`    | string    |                           |
 
-* index on `email`, `unique: true`
+* index on `username`, `unique: true`
 * index on `session_token`, `unique: true`
 
 ## `messages`
@@ -23,6 +20,7 @@
 | `body`        | text      | not null                       |
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `chatroom_id` | integer   | not null, indexed, foreign key |
+| `timestamps`  | timestamp | not null                       |
 
 * `author_id` references `users`
 * index on `author_id`
@@ -35,11 +33,12 @@
 |---------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `name`        | string    | not null, indexed, unique |
-| `room_type`   | string    | not null                  |
+| `channel`     | boolean   | not null, indexed         |
 | `admin_id`    | integer   | not null, indexed         |
 
 * index on `name`, `unique: true`
 * `admin_id` references `users`
+* index on `channel`
 * index on `admin_id`
 
 ## `chatroomUsers`
@@ -52,4 +51,5 @@
 
 * `chatroom_id` references `chatrooms`
 * `user_id` references `users`
+* index on `user_id`
 * index on `[:chatroom_id, :user_id]`, `unique: true`
