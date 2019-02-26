@@ -6,18 +6,18 @@
     users: {
       1: {
        id: 1,
-       fullName: "Drew Damaskin",
-       displayName: "Drew", 
+       username: "Drew",
+       avatarURL: "http://someimageurl.com", 
       },
       2: {
        id: 2,
-       fullName: "Steve Jones",
-       displayName: "Steve"     
+       username: "Steve",
+       avatarURL: "http://someimageurl.com", 
       },
       3: {
        id: 3,
-       fullName: "Rebecca Stephens",
-       displayName: "Becca"     
+       username: "Becca",
+       avatarURL: "http://someimageurl.com", 
       }
     },
     messages: {
@@ -25,45 +25,46 @@
        id: 1,
        body: "Welcome to Cluck",
        authorId: 1,
-       chatroomId: 1
+       chatroomId: 1,
+       createdAt: "2019-01-31 12:45:30"
       },
       2: {
        id: 2,
        body: "Thanks!  So I just type stuff here I guess?",
        authorId: 2,
-       chatroomId: 1
+       chatroomId: 1,
+       createdAt: "2019-02-01 10:45:30"
       },
       3: {
        id: 3,
        body: "Hey Drew",
        authorId: 3,
-       chatroomId: 2
+       chatroomId: 2,
+       createdAt: "2019-02-01 10:55:30"
       },
       4: {
        id: 4,
        body: "Hey Becca",
        authorId: 1,
-       chatroomId: 2
+       chatroomId: 2,
+       createdAt: "2019-02-01 10:56:30"
       }
     },
     chatrooms: {
-      channels: {
-        1: {
-         id: 1,
-         name: "general",
-         roomType: "channel",
-         adminId: 1,
-         messageIds: [1, 2]
-        },
+      1: {
+       id: 1,
+       name: "general",
+       channel: true,
+       adminId: 1,
+       messageIds: [1, 2]
+      },
+      2: {
+       id: 2,
+       name: "general",
+       channel: false,
+       adminId: 3,
+       messageIds: [3, 4]
       }
-      directMessages: {
-        2: {
-         id: 2,
-         name: "general",
-         roomType: "DM",
-         adminId: 3,
-         messageIds: [3, 4]
-        }
     },
     chatroomUsers: {
       1: {
