@@ -56,14 +56,12 @@
        name: "general",
        channel: true,
        adminId: 1,
-       messageIds: [1, 2]
       },
       2: {
        id: 2,
        name: "general",
        channel: false,
        adminId: 3,
-       messageIds: [3, 4]
       }
     },
     chatroomUsers: {
