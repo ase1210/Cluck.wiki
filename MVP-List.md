@@ -8,6 +8,7 @@ Cluck, a Slack clone, is a messaging application that allows users to chat with 
     * Users can't use certain features without logging in (sending or viewing messages)
 3. **Live Chat - with Web Sockets (03/3/19 - 3 days)**
     * Logged in users can send and receive messages in real time
+    * Logged in users can edit their own messages
 4. **Channels (3/5/19 - 1 day)**
     * Logged in users can create and join channels
     * Logged in users can leave a channel (except for the general channel)
