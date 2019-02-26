@@ -20,7 +20,6 @@
 | `body`        | text      | not null                       |
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `chatroom_id` | integer   | not null, indexed, foreign key |
-| `timestamps`  | timestamp | not null                       |
 
 * `author_id` references `users`
 * index on `author_id`
@@ -53,3 +52,5 @@
 * `user_id` references `users`
 * index on `user_id`
 * index on `[:chatroom_id, :user_id]`, `unique: true`
+
+### all tables will have timestamps
