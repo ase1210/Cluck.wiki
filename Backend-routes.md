@@ -13,7 +13,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `chatroom`
+### `chatrooms`
 * `GET /api/chatrooms/` - returns a list of all chatrooms
 * `GET /api/chatrooms/:chatroom_id` - returns the chatroom information as well as the messages it contains
 * `POST /api/chatrooms` - create a new chatroom
