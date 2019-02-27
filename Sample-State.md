@@ -96,7 +96,7 @@
     loading: true/false
   },
   errors: {
-    userErrors: ["Incorrect username/password combination"],
+    sessionErrors: ["Incorrect username/password combination"],
     messageErrors: ["Message cannot be empty"],
     chatroomErrors: ["A chatroom with that name already exists"],
     chatroomUserErrors: ["That user is already in the chatroom"]
