@@ -6,7 +6,7 @@
     * `NavBar`
     * (main component goes here)
 
-### The following routes, defined in `App`, will render components below `NavBar`:
+**The following routes, defined in `App`, will render components below `NavBar`:**
 * `/`
   * `Home`
 * `/login`
