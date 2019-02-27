@@ -24,3 +24,7 @@
 * `POST /api/messages` - create a new message
 * `PATCH /api/messages/:message_id` - update a message (only message author can do this)
 * `DELETE /api/messages/:message_id` - delete a chatroom (only message author can do this)
+
+### `chatroom_users`
+* `POST /api/chatroom_users` - allows users to join a chatroom
+* `DELETE /api/chatroom_users/:chatroom_users_id` - delete chatroom membership
