@@ -42,15 +42,17 @@
 
 ## `chatroomUsers`
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `chatroom_id` | integer   | not null, foreign key |
-| `user_id`     | integer   | not null, foreign key |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `chatroom_id` | integer   | not null, foreign key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `active`      | boolean   | not null, indexed              |
 
 * `chatroom_id` references `chatrooms`
 * `user_id` references `users`
 * index on `user_id`
+* index on `active`
 * index on `[:chatroom_id, :user_id]`, `unique: true`
 
 ### all tables will have timestamps
