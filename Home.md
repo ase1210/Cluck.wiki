@@ -2,7 +2,7 @@ Welcome to the Cluck wiki!
 
 # Cluck Design Documents
 
-[Cluck Live](https://slack.com)!
+[Cluck Live](https://cluck-cluck.herokuapp.com/#/)!
 
 * [MVP List](https://github.com/ase1210/Cluck/wiki/MVP-List)
 * [Schema](https://github.com/ase1210/Cluck/wiki/Schema)
