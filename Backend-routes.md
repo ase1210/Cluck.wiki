@@ -25,4 +25,4 @@
 
 ### `chatroom_users`
 * `POST /api/chatroom_users` - allows users to join a chatroom
-* `DELETE /api/chatroom_users/:chatroom_users_id` - delete chatroom membership
+* `PATCH /api/chatroom_users/:chatroom_users_id` - update chatroom membership status
