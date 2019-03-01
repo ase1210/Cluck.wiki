@@ -56,12 +56,14 @@
        name: "general",
        channel: true,
        adminId: 1,
+       createdAt: "2019-01-01 10:56:30"
       },
       2: {
        id: 2,
        name: "general",
        channel: false,
        adminId: 3,
+       createdAt: "2019-01-01 10:56:30"
       }
     },
     chatroomUsers: {
