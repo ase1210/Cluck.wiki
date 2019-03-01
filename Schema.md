@@ -40,7 +40,7 @@
 * index on `channel`
 * index on `admin_id`
 
-## `chatroomUsers`
+## `chatroom_users`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
