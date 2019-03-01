@@ -56,6 +56,7 @@
        name: "general",
        channel: true,
        adminId: 1,
+       admin: "Drew",
        createdAt: "2019-01-01 10:56:30"
       },
       2: {
@@ -63,6 +64,7 @@
        name: "general",
        channel: false,
        adminId: 3,
+       admin: "Drew",
        createdAt: "2019-01-01 10:56:30"
       }
     },
