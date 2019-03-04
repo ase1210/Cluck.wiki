@@ -72,27 +72,32 @@
       1: {
        id: 1,
        chatroomId: 1,
-       userId: 1
+       userId: 1,
+       status: 'active'
       },
       2: {
        id: 2,
        chatroomId: 1,
        userId: 2
+       status: 'inactive'
       },
       3: {
        id: 3,
        chatroomId: 1,
        userId: 3
+       status: 'viewing'
       },
       4: {
        id: 4,
        chatroomId: 2,
        userId: 3
+       status: 'invited'
       },
       5: {
        id: 5,
        chatroomId: 2,
        userId: 1
+       status: 'pending'
       }
     }
   },
