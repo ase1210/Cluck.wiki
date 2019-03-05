@@ -24,7 +24,7 @@
 * `author_id` references `users`
 * index on `author_id`
 * `chatroom_id` references `chatrooms`
-* index on `parent_id`
+* index on `chatroom_id`
 
 ## `chatrooms`
 
