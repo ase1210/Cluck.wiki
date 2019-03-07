@@ -8,6 +8,7 @@
 
 ### `users`
 * `POST /api/users` - sign up
+* `GET /api/users` - returns a list of all users with their avatar images and username
 
 ### `session`
 * `POST /api/session` - log in
